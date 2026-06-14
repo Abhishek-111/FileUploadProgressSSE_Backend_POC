@@ -1,0 +1,15 @@
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\bin\Debug\net8.0\BusinessLogic.deps.json
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\bin\Debug\net8.0\BusinessLogic.dll
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\bin\Debug\net8.0\BusinessLogic.pdb
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\bin\Debug\net8.0\Core.dll
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\bin\Debug\net8.0\Core.pdb
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.AssemblyInfoInputs.cache
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.AssemblyInfo.cs
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\Business.CF5D6E35.Up2Date
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.dll
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\refint\BusinessLogic.dll
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\BusinessLogic.pdb
+C:\Users\abhis\OneDrive\Documents\DotNet\Projects\Google File Upload Progress POC\BusinessLogic\obj\Debug\net8.0\ref\BusinessLogic.dll

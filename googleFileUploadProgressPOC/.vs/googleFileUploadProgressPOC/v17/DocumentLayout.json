@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F41AE69B-5EB0-4DF6-A226-58A32AA45790}|..\\Core\\Core.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\core\\services\\uploaddataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\googlefileuploadprogresspoc\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|solutionrelative:controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41AE69B-5EB0-4DF6-A226-58A32AA45790}|..\\Core\\Core.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\core\\services\\progressstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40FCEBB-CA1D-4B13-AD11-6DCFB4047DC0}|..\\BusinessLogic\\BusinessLogic.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\businesslogic\\uploaddataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40FCEBB-CA1D-4B13-AD11-6DCFB4047DC0}|..\\BusinessLogic\\BusinessLogic.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\businesslogic\\interfaces\\iuploaddataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41AE69B-5EB0-4DF6-A226-58A32AA45790}|..\\Core\\Core.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\core\\interfaces\\iuploaddataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\googlefileuploadprogresspoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UploadDataService.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\UploadDataService.cs",
+              "RelativeDocumentMoniker": "..\\Core\\Services\\UploadDataService.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\UploadDataService.cs",
+              "RelativeToolTip": "..\\Core\\Services\\UploadDataService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:17:18.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UploadController.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "Controllers\\UploadController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:05:16.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvxYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:24:45.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUploadDataService.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Interfaces\\IUploadDataService.cs",
+              "RelativeDocumentMoniker": "..\\Core\\Interfaces\\IUploadDataService.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Interfaces\\IUploadDataService.cs",
+              "RelativeToolTip": "..\\Core\\Interfaces\\IUploadDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:22:55.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUploadDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\BusinessLogic\\Interfaces\\IUploadDataProvider.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogic\\Interfaces\\IUploadDataProvider.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\BusinessLogic\\Interfaces\\IUploadDataProvider.cs",
+              "RelativeToolTip": "..\\BusinessLogic\\Interfaces\\IUploadDataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:23:13.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProgressStore.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\ProgressStore.cs",
+              "RelativeDocumentMoniker": "..\\Core\\Services\\ProgressStore.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\ProgressStore.cs",
+              "RelativeToolTip": "..\\Core\\Services\\ProgressStore.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:04:35.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UploadDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\BusinessLogic\\UploadDataProvider.cs",
+              "RelativeDocumentMoniker": "..\\BusinessLogic\\UploadDataProvider.cs",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\BusinessLogic\\UploadDataProvider.cs",
+              "RelativeToolTip": "..\\BusinessLogic\\UploadDataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:12:01.559Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

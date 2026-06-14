@@ -1,0 +1,6 @@
+@googleFileUploadProgressPOC_HostAddress = http://localhost:5100
+
+GET {{googleFileUploadProgressPOC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
