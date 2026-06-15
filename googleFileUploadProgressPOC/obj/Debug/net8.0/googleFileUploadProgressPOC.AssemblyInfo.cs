@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("googleFileUploadProgressPOC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4da1f2c47fa21710d1abdf692a84a98140280067")]
 [assembly: System.Reflection.AssemblyProductAttribute("googleFileUploadProgressPOC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("googleFileUploadProgressPOC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\googlefileuploadprogresspoc\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|solutionrelative:controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F41AE69B-5EB0-4DF6-A226-58A32AA45790}|..\\Core\\Core.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\core\\services\\uploaddataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F41AE69B-5EB0-4DF6-A226-58A32AA45790}|..\\Core\\Core.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\core\\services\\uploaddataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\googlefileuploadprogresspoc\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{733BB5FB-638C-4E00-824B-E7E35DEFED91}|googleFileUploadProgressPOC.csproj|solutionrelative:controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F41AE69B-5EB0-4DF6-A226-58A32AA45790}|..\\Core\\Core.csproj|c:\\users\\abhis\\onedrive\\documents\\dotnet\\projects\\google file upload progress poc\\core\\services\\progressstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -33,29 +33,29 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "UploadDataService.cs",
               "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\UploadDataService.cs",
               "RelativeDocumentMoniker": "..\\Core\\Services\\UploadDataService.cs",
               "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\UploadDataService.cs",
               "RelativeToolTip": "..\\Core\\Services\\UploadDataService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T10:17:18.94Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "UploadController.cs",
               "DocumentMoniker": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Controllers\\UploadController.cs",
               "RelativeDocumentMoniker": "Controllers\\UploadController.cs",
-              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Controllers\\UploadController.cs*",
-              "RelativeToolTip": "Controllers\\UploadController.cs*",
+              "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\googleFileUploadProgressPOC\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "Controllers\\UploadController.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAgwCcAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T10:05:16.173Z",

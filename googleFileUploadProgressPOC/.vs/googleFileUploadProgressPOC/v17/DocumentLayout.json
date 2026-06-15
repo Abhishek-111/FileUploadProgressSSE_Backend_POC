@@ -43,7 +43,7 @@
               "RelativeDocumentMoniker": "..\\Core\\Services\\UploadDataService.cs",
               "ToolTip": "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Core\\Services\\UploadDataService.cs",
               "RelativeToolTip": "..\\Core\\Services\\UploadDataService.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBsAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T10:17:18.94Z",
               "EditorCaption": ""
@@ -58,8 +58,7 @@
               "RelativeToolTip": "Controllers\\UploadController.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAgwCcAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T10:05:16.173Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-12T10:05:16.173Z"
             },
             {
               "$type": "Document",
@@ -71,8 +70,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAABAAAAAAAAAAAADwvxYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T10:24:45.681Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-12T10:24:45.681Z"
             },
             {
               "$type": "Document",
@@ -84,8 +82,7 @@
               "RelativeToolTip": "..\\Core\\Interfaces\\IUploadDataService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-13T09:22:55.676Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-13T09:22:55.676Z"
             },
             {
               "$type": "Document",
@@ -97,8 +94,7 @@
               "RelativeToolTip": "..\\BusinessLogic\\Interfaces\\IUploadDataProvider.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T10:23:13.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-12T10:23:13.815Z"
             },
             {
               "$type": "Document",
@@ -110,8 +106,7 @@
               "RelativeToolTip": "..\\Core\\Services\\ProgressStore.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAkwAgAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-13T09:04:35.7Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-13T09:04:35.7Z"
             },
             {
               "$type": "Document",
@@ -123,8 +118,7 @@
               "RelativeToolTip": "..\\BusinessLogic\\UploadDataProvider.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T10:12:01.559Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-12T10:12:01.559Z"
             }
           ]
         }
