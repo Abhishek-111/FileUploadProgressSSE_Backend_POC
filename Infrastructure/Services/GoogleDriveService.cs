@@ -4,6 +4,7 @@ using Google.Apis.Services;
 using Google.Apis.Util.Store;
 using Infrastructure.Services.Interfaces;
 using Microsoft.AspNetCore.Http;
+using Shared.Constants;
 
 namespace Infrastructure.Services
 {
@@ -11,10 +12,14 @@ namespace Infrastructure.Services
     {
         private DriveService? driveService;
 
+        /// <summary>
+        /// Initialize the drive service
+        /// </summary>
+        /// <returns></returns>
         public async Task InitializeAsync()
         {
             using var stream = new FileStream(
-                "C:\\Users\\abhis\\OneDrive\\Documents\\DotNet\\Projects\\Google File Upload Progress POC\\Infrastructure\\Credentials\\credentials.json",
+                Constants.CREDENTIALS_PATH,
                 FileMode.Open,
                 FileAccess.Read);
 
@@ -29,10 +34,11 @@ namespace Infrastructure.Services
                 new BaseClientService.Initializer
                 {
                     HttpClientInitializer = credential,
-                    ApplicationName = "File Upload POC"
+                    ApplicationName = Constants.APPLICATION_NAME
                 });
         }      
 
+        ///<inheritdoc/>
         public async Task UploadFileAsync(IFormFile file)
         {
             try
@@ -50,7 +56,7 @@ namespace Infrastructure.Services
                         Name = file.FileName,
                         Parents = new List<string>
                         {
-                            "1L33hO0hRNwXM39_3ZGyijwQDODPxOlTw"
+                            Constants.GOOGLE_DRIVE_FOLDER_ID
                         }
                     };
 

@@ -14,6 +14,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+//Dependencies
 builder.Services.AddScoped<IUploadDataProvider, UploadDataProvider>();
 builder.Services.AddScoped<IUploadDataService, UploadDataService>();
 builder.Services.AddSingleton<ProgressStore>();

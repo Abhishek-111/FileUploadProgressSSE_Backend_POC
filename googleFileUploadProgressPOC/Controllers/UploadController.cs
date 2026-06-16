@@ -1,6 +1,5 @@
 ﻿using BusinessLogic.Interfaces;
 using Core.Services;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace googleFileUploadProgressPOC.Controllers
@@ -9,8 +8,17 @@ namespace googleFileUploadProgressPOC.Controllers
     [ApiController]
     public class UploadController(IUploadDataProvider uploadDataProvider) : ControllerBase
     {
-        private readonly IUploadDataProvider uploadDataProvider = uploadDataProvider;        
+        /// <summary>
+        /// IUploadDataProvider
+        /// </summary>
+        private readonly IUploadDataProvider uploadDataProvider = uploadDataProvider;
 
+        /// <summary>
+        /// UploadFiles Action method
+        /// </summary>
+        /// <param name="files"></param>
+        /// <param name="uploadId"></param>
+        /// <returns></returns>
         [HttpPost]
         public async Task<IActionResult> UploadFiles([FromForm] List<IFormFile> files, [FromForm] string uploadId)
         {
@@ -19,6 +27,12 @@ namespace googleFileUploadProgressPOC.Controllers
             return Ok(isSuccess);
         }
 
+        /// <summary>
+        /// Progress SSE
+        /// </summary>
+        /// <param name="uploadId"></param>
+        /// <param name="progressStore"></param>
+        /// <returns></returns>
         [HttpGet("progress/{uploadId}")]
         public async Task Progress(string uploadId, [FromServices] ProgressStore progressStore)
         {
