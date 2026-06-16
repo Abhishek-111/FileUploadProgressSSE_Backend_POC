@@ -2,6 +2,8 @@ using BusinessLogic;
 using BusinessLogic.Interfaces;
 using Core.Interfaces;
 using Core.Services;
+using Infrastructure.Services;
+using Infrastructure.Services.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,6 +17,7 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddScoped<IUploadDataProvider, UploadDataProvider>();
 builder.Services.AddScoped<IUploadDataService, UploadDataService>();
 builder.Services.AddSingleton<ProgressStore>();
+builder.Services.AddScoped<IGoogleDriveService, GoogleDriveService>();
 
 
 // cors configuration

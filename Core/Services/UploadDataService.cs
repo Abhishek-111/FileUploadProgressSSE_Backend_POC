@@ -1,4 +1,5 @@
 ﻿using Core.Interfaces;
+using Infrastructure.Services.Interfaces;
 using Microsoft.AspNetCore.Http;
 
 namespace Core.Services
@@ -6,9 +7,11 @@ namespace Core.Services
     public class UploadDataService : IUploadDataService
     {
         private readonly ProgressStore progressStore;
-        public UploadDataService(ProgressStore progressStore)
+        private readonly IGoogleDriveService googleDriveService;
+        public UploadDataService(ProgressStore progressStore, IGoogleDriveService googleDriveService)
         {
             this.progressStore = progressStore;
+            this.googleDriveService = googleDriveService;
         }
 
         public async Task<bool> UploadFileAsync(List<IFormFile> files, string uploadId)
@@ -19,7 +22,8 @@ namespace Core.Services
             foreach(var file in files)
             {
                 // simulating delay of 2 sec
-                await Task.Delay(2000);
+                //await Task.Delay(2000);
+                await this.googleDriveService.UploadFileAsync(file);
 
                 uploaded += 1;
 
